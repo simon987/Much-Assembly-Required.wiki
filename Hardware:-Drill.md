@@ -1,12 +1,12 @@
 Apachicorp's _APH13 Mining drill_ is an all-in-one solution for all your excavation needs! Its electric motor can operate at two different speeds.
 
 ### Specifications
-Manifacturer: Apachicorp  
+Manufacturer: Apachicorp  
 Version: 1.0B  
 Default address: `0x0005`  
 Hardware id: `0x0005`  
 
-### Interrupt Behavor
+### Interrupt Behavior
 | Value of A | Action | Energy cost | Result |
 | --- | --- | --- | --- |
 | `1` | `POLL` | `0 kJ` | Get the status of the drill |
