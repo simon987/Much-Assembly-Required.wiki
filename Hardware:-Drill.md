@@ -4,7 +4,7 @@ Apachicorp's _APH13 Mining drill_ is an all-in-one solution for all your excavat
 Manufacturer: Apachicorp  
 Version: 1.0B  
 Default address: `0x0005`  
-Hardware id: `0x0005`  
+Hardware ID: `0x0005`  
 
 ### Interrupt Behavior
 | Value of A | Action | Energy cost | Result |
