@@ -1,6 +1,3 @@
-# Central processing unit (CPU)
-Work in progress
-
 ## CPU Architecture
 
 Work in progress
