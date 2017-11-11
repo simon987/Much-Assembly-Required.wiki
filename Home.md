@@ -7,6 +7,7 @@ Welcome to the Much-Assembly-Required wiki!
 
 ### Assembly language
 - [Instruction Set](https://github.com/simon987/Much-Assembly-Required-3/wiki/Instruction-set)
+- [CPU](https://github.com/simon987/Much-Assembly-Required/wiki/CPU)
 
 ### [Hardware](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware)
 - [Drill](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Drill)
