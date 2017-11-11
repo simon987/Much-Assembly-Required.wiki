@@ -2,7 +2,7 @@ Bexsh Optics's _Multi Purpose Laser_ is an indispensable tool for any automated 
 
 ### Specifications
 Manufacturer: Bexsh Optics  
-Version: 1.0B
+Version: 1.0B  
 Default address: `0x0002`  
 Hardware ID: `0x0002`  
 
