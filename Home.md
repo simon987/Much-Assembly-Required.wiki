@@ -5,6 +5,9 @@ Welcome to the Much-Assembly-Required wiki!
 
 ## Game documentation
 
+### Assembly language
+- [Instruction Set](https://github.com/simon987/Much-Assembly-Required-3/wiki/Instruction-set)
+
 ### [Hardware](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware)
 - [Drill](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Drill)
 - [Inventory](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Inventory)
