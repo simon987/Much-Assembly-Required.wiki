@@ -23,8 +23,9 @@ HWI INVENTORY_HW
 
 
 - [Drill](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Drill)
-- Inventory
-- Laser
-- Legs
-- Radar
-- Keyboard
+- [Inventory](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Inventory)
+- [Laser](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Laser)  
+- [Legs](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Legs)
+- [LiDAR](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-LiDAR)  
+- [Keyboard](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Keyboard)  
+- [Hologram Projector](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Hologram)
