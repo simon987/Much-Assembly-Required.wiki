@@ -12,8 +12,7 @@ HWQ A
 
 The **HWI** (Hardware Interupt) instruction sends an interrupt to the hardware device at the specified address
 ```assembly
-; Get the current held item id
-INVENTORY_HW equ 0x0006 ; An inventory module is connected at address 0x006
+INVENTORY_HW equ 0x0006 ; An inventory module is connected at address 0x006. Define a constant
 MOV A, 1 ; The Inventory hardware expects 1 (POLL) or 2 (CLEAR)
 HWI INVENTORY_HW
 ; B = current held item id 
@@ -30,3 +29,5 @@ HWI INVENTORY_HW
 - [Keyboard](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Keyboard)  
 - [Hologram Projector](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Hologram)
 - [Battery](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Battery)
+- [Random number generator](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware-Random-Number-Generator)
+- [Clock](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Clock)
