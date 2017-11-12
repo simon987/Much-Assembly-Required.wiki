@@ -1,0 +1,12 @@
+Generic Universe clock. 
+
+### Specifications
+Manufacturer: 立方電子  
+Version: 1.0B  
+Default address: `0x0008`  
+Hardware ID: `0x0008`   
+
+### Interrupt Behavior 
+| Value of A | Action | Energy cost | Result |
+| --- | --- | --- | --- |
+| (any) | `POLL` | `0 kJ` | Get the current time in ticks since the beginning of the universe  |
