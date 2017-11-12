@@ -29,3 +29,4 @@ HWI INVENTORY_HW
 - [LiDAR](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-LiDAR)  
 - [Keyboard](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Keyboard)  
 - [Hologram Projector](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Hologram)
+- [Battery](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Battery)
