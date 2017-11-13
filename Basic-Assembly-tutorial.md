@@ -1,4 +1,4 @@
-Tutorial under construction
+Tutorial under construction, join the [Slack team](https://join.slack.com/t/muchassemblyrequired/shared_invite/enQtMjY3Mjc1OTUwNjEwLTkyOTIwOTA5OGY4MDVlMGI4NzM5YzlhMWJiMGY1OWE2NjUxODQ1NWQ1YTcxMTA1NGZkYzNjYzMyM2E1ODdmNzg) for help
 
 ## The very basics
 ### Binary and hexadecimal number representation
