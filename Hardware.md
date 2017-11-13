@@ -27,7 +27,7 @@ HWI INVENTORY_HW
 - [Legs](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Legs)
 - [LiDAR](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-LiDAR)  
 - [Keyboard](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Keyboard)  
-- [Hologram Projector](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Hologram)
+- [Hologram Projector](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Hologram-Projector)
 - [Battery](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Battery)
 - [Random number generator](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware-Random-Number-Generator)
 - [Clock](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Clock)
