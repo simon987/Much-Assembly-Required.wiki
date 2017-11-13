@@ -16,4 +16,4 @@ Welcome to the Much-Assembly-Required wiki!
 - [Legs](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Legs)
 - [LiDAR](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-LiDAR)  
 - [Keyboard](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Keyboard)  
-- [Hologram Projector](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Hologram)
+- [Hologram Projector](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Hologram-Projector)
