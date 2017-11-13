@@ -17,3 +17,8 @@ Welcome to the Much-Assembly-Required wiki!
 - [LiDAR](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-LiDAR)  
 - [Keyboard](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Keyboard)  
 - [Hologram Projector](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Hologram-Projector)
+
+
+### Game universe
+- [Game universe](https://github.com/simon987/Much-Assembly-Required/wiki/Game-Universe)
+- [World](https://github.com/simon987/Much-Assembly-Required/wiki/World)
