@@ -2,6 +2,7 @@ Welcome to the Much-Assembly-Required wiki!
 
 ## Tutorials:
 - [Basic Assembly tutorial](https://github.com/simon987/Much-Assembly-Required/wiki/Basic-Assembly-tutorial)  
+- [Assembly program examples](https://github.com/simon987/Much-Assembly-Required/wiki/Assembly-program-examples)
 
 ## Game documentation
 
