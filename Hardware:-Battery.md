@@ -14,3 +14,7 @@ Maximum Capacity: 60,000 kJ
 | `2` | `GET_MAX_CAPACITY` | `0 kJ` | Copy the maximum capacity of the battery in the B register |
 
 As of v1.2a, the only way to refill the battery is to use the temporary `REFILL` = `0xFFFF` value in the A register (See [#2](https://github.com/simon987/Much-Assembly-Required/issues/2))
+```assembly
+MOV A, 0xFFFF
+HWI 0x000A
+````
