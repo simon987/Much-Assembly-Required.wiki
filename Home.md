@@ -27,3 +27,7 @@ Welcome to the Much-Assembly-Required wiki!
 ### Game universe
 - [Game universe](https://github.com/simon987/Much-Assembly-Required/wiki/Game-Universe)
 - [World](https://github.com/simon987/Much-Assembly-Required/wiki/World)
+- [Day Night Cycle and solar Energy](https://github.com/simon987/Much-Assembly-Required/wiki/Day-Night-Cycle-and-solar-Energy)  
+- [Biomass](https://github.com/simon987/Much-Assembly-Required/wiki/Biomass)  
+- [NPC Factory](https://github.com/simon987/Much-Assembly-Required/wiki/NPC-Factory)
+- [Non Player Character (NPC)](https://github.com/simon987/Much-Assembly-Required/wiki/Non-Player-Character-(NPC))
