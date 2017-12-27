@@ -9,7 +9,7 @@ Make sure to join the [Slack chat](https://join.slack.com/t/muchassemblyrequired
 ## Game documentation
 
 ### Assembly language
-- [Instruction Set](https://github.com/simon987/Much-Assembly-Required-3/wiki/Instruction-set)
+- [Instruction Set](https://github.com/simon987/Much-Assembly-Required/wiki/Instruction-set)
 - [CPU](https://github.com/simon987/Much-Assembly-Required/wiki/CPU)
 
 ### [Hardware](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware)
