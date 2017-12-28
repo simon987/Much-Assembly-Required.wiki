@@ -33,3 +33,4 @@ Make sure to join the [Slack chat](https://join.slack.com/t/muchassemblyrequired
 - [Biomass](https://github.com/simon987/Much-Assembly-Required/wiki/Biomass)  
 - [NPC Factory](https://github.com/simon987/Much-Assembly-Required/wiki/NPC-Factory)
 - [Non Player Character (NPC)](https://github.com/simon987/Much-Assembly-Required/wiki/Non-Player-Character-(NPC))
+- [Items](https://github.com/simon987/Much-Assembly-Required/wiki/Items)
