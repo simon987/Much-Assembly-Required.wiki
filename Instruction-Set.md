@@ -15,6 +15,7 @@
 | **JGE** *target* | *mem/reg/imm* | 0x10 |`- - - - -` |
 | **JL** *target* | *mem/reg/imm* |  0x11 |`- - - - -` |
 | **JLE** *target* | *mem/reg/imm* |  0x12 |`- - - - -` |
+| **JMP** *target* | *mem/reg/imm* |  0x0A |`- - - - -` |
 | **JNS** *target* | *mem/reg/imm* | 0x1B |`- - - - -` |
 | **JNZ** *target* | *mem/reg/imm* | 0x0D |`- - - - -` |
 | **JZ** *target* | *mem/reg/imm* |  0x0E |`- - - - -` |
