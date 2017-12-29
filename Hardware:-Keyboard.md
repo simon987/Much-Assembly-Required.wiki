@@ -1,5 +1,3 @@
-(Keyboard is work is progress and does not work in the current version)
-
 Your current computer keyboard can be connected wirelessly to your Cubot's microprocessor. The wireless receiver can queue up to 16 key presses in its internal buffer.
 
 ### Specifications
