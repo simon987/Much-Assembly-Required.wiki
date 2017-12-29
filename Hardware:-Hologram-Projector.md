@@ -16,13 +16,13 @@ Hardware ID: `0x0009`
 Note that the Hologram Projector will clear itself at the end of the tick, it is only necessary to use CLEAR when you want to cancel a DISPLAY command executed within the same tick.
 
 ### Usage examples
-Display the number 10
-```s
+Display the number 10, which will be shown as `0x000A`
+```assembly
+HWID_HOLO    EQU 0x9
+DISPLAY_HEX  EQU 1
 .text
-    HWID_HOLO           EQU 0x9
-    DISPLAY_HEX    EQU 1
-	MOV A, DISPLAY_HEX
-	MOV B, 10
-	HWI HWID_HOLO
-	BRK
+    MOV A, DISPLAY_HEX
+    MOV B, 10
+    HWI HWID_HOLO
+    BRK
 ```
