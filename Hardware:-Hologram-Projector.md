@@ -26,3 +26,16 @@ HOLO_DISPLAY_HEX  EQU 1
     HWI HWID_HOLO
     BRK
 ```
+
+Display "hello!"
+```assembly
+HWID_HOLO    EQU 0x9
+HOLO_DISPLAY_STRING  EQU 2
+.data
+    string: DW "hello!", 0
+.text
+    MOV A, HOLO_DISPLAY_STRING
+    MOV X, string
+    HWI HWID_HOLO
+    BRK
+```
