@@ -11,13 +11,18 @@
 | **DIV** *source* | *mem/reg/imm* |  0x18 |`- - - - -` |
 | **HWI** *source* | *mem/reg/imm* | 0x09 |`- - - - -` |
 | **HWQ** *source* | *mem/reg/imm* | 0x1C |`- - - - -` |
+| **JC** *target* | *mem/reg/imm* | 0x21 |`- - - - -` |
 | **JG** *target* | *mem/reg/imm* | 0x0F |`- - - - -` |
 | **JGE** *target* | *mem/reg/imm* | 0x10 |`- - - - -` |
 | **JL** *target* | *mem/reg/imm* |  0x11 |`- - - - -` |
 | **JLE** *target* | *mem/reg/imm* |  0x12 |`- - - - -` |
 | **JMP** *target* | *mem/reg/imm* |  0x0A |`- - - - -` |
+| **JNC** *target* | *mem/reg/imm* | 0x22 |`- - - - -` |
+| **JNO** *target* | *mem/reg/imm* | 0x25 |`- - - - -` |
 | **JNS** *target* | *mem/reg/imm* | 0x1B |`- - - - -` |
 | **JNZ** *target* | *mem/reg/imm* | 0x0D |`- - - - -` |
+| **JO** *target* | *mem/reg/imm* | 0x24 |`- - - - -` |
+| **JS** *target* | *mem/reg/imm* | 0x1A |`- - - - -` |
 | **JZ** *target* | *mem/reg/imm* |  0x0E |`- - - - -` |
 | **MOV** *destination*, *source* | *mem/reg*, *mem/reg/imm* |0x01 |`- - - - -` |
 | **MUL** *source* | *mem/reg/imm* |  0x17 |`X - - X -` |
