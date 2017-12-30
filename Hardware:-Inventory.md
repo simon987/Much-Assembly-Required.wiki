@@ -9,5 +9,5 @@ Hardware ID: `0x0006`
 ### Interrupt Behavior
 | Value of A | Action | Energy cost | Result |
 | --- | --- | --- | --- |
+| `0` | `CLEAR` | `100 kJ` | Safely destroy the contents of the inventory |
 | `1` | `POLL` | `0 kJ` | Get the contents of the inventory (B = Item ID, `0x0000` if empty) |
-| `2` | `CLEAR` | `100 kJ` | Safely destroy the contents of the inventory |
