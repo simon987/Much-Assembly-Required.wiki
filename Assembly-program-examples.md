@@ -88,7 +88,7 @@ Constants by hackersoup with help from
 Insert this code before the new code you write for MuchAssemblyRequired, and use a text editor like VSCode, Notepad++, Sublime, etc. for auto-complete.
 </summary>
 
-```
+```assembly
 ;; Hardware IDs
 HWID_LEGS     equ 0x1
 HWID_LASER    equ 0x2
