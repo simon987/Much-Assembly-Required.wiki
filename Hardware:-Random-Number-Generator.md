@@ -10,4 +10,4 @@ Random number bounds: `0x0000` - `0xFFFF`
 ### Interrupt Behavior
 | Value of A | Action | Energy cost | Result |
 | --- | --- | --- | --- |
-| (any) | `POLL` | `1 kJ` | Copy a randomly generated word into the B register  |
+| (any) | `RANDOM_POLL` | `1 kJ` | Copy a randomly generated word into the B register  |
