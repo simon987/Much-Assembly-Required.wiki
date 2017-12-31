@@ -11,6 +11,7 @@ Make sure to join the [Slack chat](https://join.slack.com/t/muchassemblyrequired
 ### Assembly language
 - [Instruction Set](https://github.com/simon987/Much-Assembly-Required/wiki/Instruction-set)
 - [CPU](https://github.com/simon987/Much-Assembly-Required/wiki/CPU)
+- [Assembler directives](https://github.com/simon987/Much-Assembly-Required/wiki/Assembler-directives)
 
 ### [Hardware](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware)
 - [Hologram Projector](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Hologram-Projector)
