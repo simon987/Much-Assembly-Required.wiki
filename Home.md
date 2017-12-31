@@ -25,6 +25,8 @@ Make sure to join the [Slack chat](https://join.slack.com/t/muchassemblyrequired
 - [Random number generator](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Random-Number-Generator)
 - [Clock](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Clock)
 - [Floppy Drive](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Floppy-Drive)
+- [Universal Com Port](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Universal-Com-Port)
+- [Radio Receiver](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Radio-Receiver)
 
 
 ### Game universe
