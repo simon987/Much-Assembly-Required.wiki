@@ -17,4 +17,4 @@ Hardware ID: `0x000D`
 
 Note that a Cubot can send a message to another Cubot's internal buffer, which will be emptied into his console screen. Currently, the [Radio Tower](https://github.com/simon987/Much-Assembly-Required/wiki/Radio-Tower) is the only other object with a Com Port.
 
-* As of 2017-12-30, the B register is left untouched by the Hardware
+\* As of 2017-12-30, the B register is left untouched by the Hardware
