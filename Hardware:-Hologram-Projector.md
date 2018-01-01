@@ -30,7 +30,6 @@ HOLO_DISPLAY_HEX  EQU 1
     HWI HWID_HOLO
     BRK
 ```
-
 ```assembly
 ; Displaying the string "hello!"
 HWID_HOLO    EQU 0x9
@@ -43,7 +42,6 @@ HOLO_DISPLAY_STRING  EQU 2
     HWI HWID_HOLO
     BRK
 ```
-
 ```assembly
 ; Displaying the decimal 42
 HWID_HOLO    EQU 0x9
@@ -53,6 +51,23 @@ HOLO_DISPLAY_DEC  EQU 3
 .text
     MOV A, HOLO_DISPLAY_DEC
     MOV B, DECIMAL
+    HWI HWID_HOLO
+    BRK
+```
+```assembly
+; Displaying the decimal 42 in red
+HWID_HOLO    EQU 0x9
+HOLO_DISPLAY_DEC  EQU 3
+HOLO_DISPLAY_COLOR  EQU 4
+.data
+    DEC EQU 42
+.text
+    MOV A, HOLO_DISPLAY_COLOR
+    MOV B, 0x00FF
+    MOV C, 0x0000
+    HWI HWID_HOLO
+    MOV A, HOLO_DISPLAY_DEC
+    MOV B, DEC
     HWI HWID_HOLO
     BRK
 ```
