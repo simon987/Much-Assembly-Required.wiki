@@ -3,4 +3,4 @@
 | - | - |
 | Biomass | `0x0001` |
 | Iron | undefined |
-| Copper | undefined |
+| Copper | `0x0004` |
