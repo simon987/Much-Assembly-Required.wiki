@@ -650,7 +650,7 @@ if count == 1:
 if new_sign_bit == 1:
     CARRY_FLAG = 1
 else:
-    CARRY_FLAG = 1
+    CARRY_FLAG = 0
 ```
 
 # JC
@@ -724,7 +724,7 @@ if count == 1:
 if (destination & 0x01) == 1:
     CARRY_FLAG = 1
 else:
-    CARRY_FLAG = 1
+    CARRY_FLAG = 0
 ```
 
 # JO
