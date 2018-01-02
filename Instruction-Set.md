@@ -67,6 +67,7 @@ The only way to set these flags is by using instructions and the only way to rea
 > NOTE: The flags might be readable in the future
 
 >for more information check the [docs](https://github.com/simon987/Much-Assembly-Required/wiki/CPU#the-flags-register)
+>
 > NOTE: The table below was copied from the link above. There is more info available, if you have trouble understanding the flags we strongly suggest you read the section in the link.
 
 | Flag | Description |
