@@ -33,3 +33,5 @@ Even more detailed information, always with examples that can be tested within t
 ### The Assembly Language
 
 ### *Tick* mechanics
+
+## Useful code snippets
