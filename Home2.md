@@ -28,10 +28,8 @@ Details about the hardware with minimal code examples on how to use them.
 
 Even more detailed information, always with examples that can be tested within the game itself, so the user can see the effect of what’s being taught on the behavior of his Cubot.
 
-### Binary Math
-
-### Hexadecimal Math
+### Binary and Hexadecimal Math
 
 ### The Assembly Language
 
-### The *Tick* mechanics
+### *Tick* mechanics
