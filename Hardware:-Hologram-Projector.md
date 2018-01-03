@@ -23,7 +23,9 @@ Note that the Hologram Projector will clear itself at the end of the tick, it is
 HWID_HOLO         EQU 0x9                 ;; setup constants
 HOLO_DISPLAY_HEX  EQU 1
 .data
-    DISPLAYED_HEX EQU 0X000A              ;; create a word in memory called DISPLAYED_HEX and set its value to
+    DISPLAYED_HEX EQU 0X000A              ;; create a word in
+                                          ;; memory called DISPLAYED_HEX
+                                          ;; and set its value to
                                           ;; 0x000A
 .text
     MOV A, HOLO_DISPLAY_HEX               ;; MOV the constant HOLO_DISPLAY_HEX into register A
