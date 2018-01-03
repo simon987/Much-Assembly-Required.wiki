@@ -2,6 +2,8 @@ Welcome to the Much Assembly Required wiki!
 
 Make sure to join the [Slack chat](https://join.slack.com/t/muchassemblyrequired/shared_invite/enQtMjY3Mjc1OTUwNjEwLTkyOTIwOTA5OGY4MDVlMGI4NzM5YzlhMWJiMGY1OWE2NjUxODQ1NWQ1YTcxMTA1NGZkYzNjYzMyM2E1ODdmNzg)!
 
+**(temporary?)** [Old Home page](https://github.com/simon987/Much-Assembly-Required/wiki/Home-(old))
+
 # Much Assembly Required
 
 Much Assembly Required puts you in control of your very own Cubot programmable robot. Your Cubot is fully programmable and acts only in accordance to the software that you have written for it. Without your command your Cubot will just sit still for eternity, awaiting the moment that you reach out to take control.
