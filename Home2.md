@@ -8,9 +8,9 @@ The Cubot unit is equipped with the latest and greatest 16-bit MAR-CPU, along wi
 
 * [The Cubot Manuals](https://github.com/simon987/Much-Assembly-Required/wiki/The-Cubot-Manuals) contains the Cubot's specifications
 
-Check out our [Basic Assembly Tutorial](https://github.com/simon987/Much-Assembly-Required/wiki/Basic-Assembly-tutorial) if you need to know anything from the Cubot's programming language.
+If you don't feel familiar enough with Assembly, check out our [Basic Assembly Tutorial](https://github.com/simon987/Much-Assembly-Required/wiki/Basic-Assembly-tutorial).
 
-[Learn by Examples](https://github.com/simon987/Much-Assembly-Required/wiki/Learn-by-Examples) if you want to see your Cubot doing funny stuff as you comprehend how it works.
+Or [Learn by Examples](https://github.com/simon987/Much-Assembly-Required/wiki/Learn-by-Examples) if you want to see your Cubot doing funny stuff as you comprehend how it works.
 
 We also have a series of [Useful Code Snippets](https://github.com/simon987/Much-Assembly-Required/wiki/Useful-Code-Snippets) for you to enhance your Cubot's intelligence.
 
