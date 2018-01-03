@@ -1,6 +1,11 @@
 # The Cubot's Structure Overview
 
-An image showing the Cubot's parts (CPU, registers and hardware) followed by brief descriptions.
+[Add an image showing the Cubot's parts (CPU, registers and hardware) followed by brief descriptions.]
+
+# [CPU](https://github.com/simon987/Much-Assembly-Required/wiki/CPU)
+
+- [Instruction Set](https://github.com/simon987/Much-Assembly-Required/wiki/Instruction-set)
+- [Assembler directives](https://github.com/simon987/Much-Assembly-Required/wiki/Assembler-directives)
 
 # [Hardware](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware)
 - [Hologram Projector](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Hologram-Projector)
@@ -16,8 +21,3 @@ An image showing the Cubot's parts (CPU, registers and hardware) followed by bri
 - [Floppy Drive](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Floppy-Drive)
 - [Universal Com Port](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Universal-Com-Port)
 - [Radio Receiver](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Radio-Receiver)
-
-# [CPU](https://github.com/simon987/Much-Assembly-Required/wiki/CPU)
-
-- [Instruction Set](https://github.com/simon987/Much-Assembly-Required/wiki/Instruction-set)
-- [Assembler directives](https://github.com/simon987/Much-Assembly-Required/wiki/Assembler-directives)
