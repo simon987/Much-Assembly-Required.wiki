@@ -1,4 +1,4 @@
-# Introduction
+# Much Assembly Required
 
 Much Assembly Requires puts you in control of your very own Cubot programmable robot. Your Cubot is fully programmable and acts only in accordance to the software that you have written for it. Without your command your Cubot will just sit still for eternity, awaiting the moment that you reach out to take control.
 
