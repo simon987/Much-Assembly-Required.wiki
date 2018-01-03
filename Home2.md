@@ -1,14 +1,10 @@
 # Introduction
 
-<details>
-<summary>Lore example</summary>
+Much Assembly Requires puts you in control of your very own Cubot programmable robot. Your Cubot is fully programmable and acts only in accordance to the software that you have written for it. Without your command your Cubot will just sit still for eternity, awaiting the moment that you reach out to take control.
 
-It’s 2200 A.C. and the human race is about to collapse. Our soil is dying and our resources are very scarce. The atmosphere has become too toxic for us to breathe freely and now we’re living underground, prisoners of our own will.
+The Cubot unit is equipped with the latest and greatest 16-bit MAR CPU, along with 64 kilowords of memory (128kB). Attached to the CPU are various peripherals to let your Cubot interact with the world, including legs, a LiDAR unit, and Hologram Projector among many others. For mass storage the Cubot is equipped with a single 1.44MB floppy disk drive.
 
-At the moment, our survival depends on tasks performed by Cubots, cheap and yet powerful robots that we can afford. Cubots are responsible for gathering supplies in hostile environments that we’re not able to reach safely.
-
-We’re looking for skilled programmers who can teach Cubots how to perform these tasks for us. Candidates will gain access to a free Cubot and a didactic book of instructions on how to program it.
-</details>
+Explore the various worlds, collect resources, find NPCs, interact with other Cubots – the universe is your sandbox to explore.
 
 # The Game Universe
 
