@@ -1,1 +1,3 @@
-[todo]
+* [Constants](https://github.com/simon987/Much-Assembly-Required/wiki/Snippet:-Constants)
+* [Dump memory to disk](https://github.com/simon987/Much-Assembly-Required/wiki/Snippet:-Dump-memory-to-disk)
+* [Manhatan Distance](https://github.com/simon987/Much-Assembly-Required/wiki/Snippet:-Manhatan-distance)
