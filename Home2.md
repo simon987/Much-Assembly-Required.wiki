@@ -15,3 +15,7 @@ Check out our [Basic Assembly Tutorial](https://github.com/simon987/Much-Assembl
 We also have a series of [Useful Code Snippets](https://github.com/simon987/Much-Assembly-Required/wiki/Useful-Code-Snippets) for you to enhance your Cubot's intelligence.
 
 Explore the various worlds, collect resources, find NPCs, interact with other Cubots – the universe is your sandbox to explore.
+
+## Collaborating
+
+If you want to help Much Assembly Required grow, please read the [Collaboration Guide](https://github.com/simon987/Much-Assembly-Required/wiki/Collaboration-Guide) so you can understand a little more how we've been working so far.
