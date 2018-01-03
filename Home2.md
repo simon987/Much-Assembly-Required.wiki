@@ -8,4 +8,8 @@ The Cubot unit is equipped with the latest and greatest 16-bit MAR-CPU, along wi
 
 * [The Cubot Manuals](https://github.com/simon987/Much-Assembly-Required/wiki/The-Cubot-Manuals) teaches you everything you need to know to control your Cubot
 
+Check out our [Basic Assembly Tutorial](https://github.com/simon987/Much-Assembly-Required/wiki/Basic-Assembly-tutorial) if you need to know anything from the Cubot's programming language.
+
+Or [Learn by Examples](#) if you want to see your Cubot doing funny stuff as you understand how to program it.
+
 Explore the various worlds, collect resources, find NPCs, interact with other Cubots – the universe is your sandbox to explore.
