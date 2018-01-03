@@ -1,6 +1,6 @@
-# The Cubot's Structure Overview
+# The Cubot's Structure
 
-[Add an image showing the Cubot's parts (CPU, registers and hardware) followed by brief descriptions.]
+[Add an image showing the Cubot's parts (CPU, registers and hardware)]
 
 # [CPU](https://github.com/simon987/Much-Assembly-Required/wiki/CPU)
 
