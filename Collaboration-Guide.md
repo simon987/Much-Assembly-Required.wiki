@@ -6,10 +6,6 @@
 
 * Be patient. Your ideas are valuable but we're still struggling to make the current features work properly and smoothly.
 
-### Communication
-
-Our main communication tool is Slack. Here's the link for [our workspace](https://join.slack.com/t/muchassemblyrequired/shared_invite/enQtMjY3Mjc1OTUwNjEwLTkyOTIwOTA5OGY4MDVlMGI4NzM5YzlhMWJiMGY1OWE2NjUxODQ1NWQ1YTcxMTA1NGZkYzNjYzMyM2E1ODdmNzg).
-
 ### Ways to contribute
 
 * **Documenting**: As Much Assembly Required grows, we need more and more documentation. Since Much Assembly Required is a highly technical game, documenting is a crucial task.
