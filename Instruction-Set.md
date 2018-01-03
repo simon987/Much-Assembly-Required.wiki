@@ -601,7 +601,7 @@ dest = ~dest
 ```py
 temp = destination
 destination = source
-source = destination
+source = temp
 ```
 
 ### ROR
