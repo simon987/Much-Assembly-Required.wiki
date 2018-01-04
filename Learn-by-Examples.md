@@ -50,7 +50,7 @@ HOLO_DISPLAY_COLOR  EQU 4
     MOV C, 0x0000                        ;; clear register C
     HWI HWID_HOLO                        ;; this interrupt will set the color to: #0000FF [C:B] also know as red
     MOV A, HOLO_DISPLAY_DEC              ;; MOV the constant HOLO_DISPLAY_DEC into register A
-    MOV B, [DISPLAYED_DECIMAL]           ;; MOV the value that DISPLAYED_DECIMAL is pointing at into register B
+    MOV B, DISPLAYED_DECIMAL             ;; MOV the value that DISPLAYED_DECIMAL is pointing at into register B
     HWI HWID_HOLO                        ;; ...
     BRK                                  ;; halt execution until next tick
 ```
