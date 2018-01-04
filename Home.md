@@ -20,6 +20,8 @@ Or [Learn by Examples](https://github.com/simon987/Much-Assembly-Required/wiki/L
 
 We also have a series of [Useful Code Snippets](https://github.com/simon987/Much-Assembly-Required/wiki/Useful-Code-Snippets) for you to enhance your Cubot's intelligence.
 
+If you want to learn from more experienced players, visit the list of [Users' Repositories](https://github.com/simon987/Much-Assembly-Required/wiki/Users'-Repositories).
+
 Explore the various worlds, collect resources, find NPCs, interact with other Cubots – the universe is your sandbox to explore.
 
 ## Collaborating
