@@ -21,3 +21,4 @@
 If you want to run Much Assembly Required locally for coding/debugging, we've got some tutorials for you.
 
 * [Installation instructions for Arch Linux](https://github.com/simon987/Much-Assembly-Required/wiki/Installation:-Arch-Linux)
+* [Installation instructions for Windows](https://github.com/simon987/Much-Assembly-Required/wiki/Installation:-Windows)
