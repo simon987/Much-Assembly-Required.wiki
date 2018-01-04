@@ -87,6 +87,7 @@ FLOPPY_WRITE_SECTOR equ 3
 ; **PASTE CONSTANTS DEFINITIONS HERE**
 .text
     CALL print_battery
+    BRK
 
 ;**************************************
 ;* print_battery()
