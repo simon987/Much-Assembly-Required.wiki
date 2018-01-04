@@ -12,7 +12,7 @@ HWID_HOLO     equ 0x9
 HWID_BATTERY  equ 0xA
 HWID_FLOPPY   equ 0xB
 HWID_RADIO    equ 0xC
-HWID_COMPORT equ 0xD
+HWID_COMPORT  equ 0xD
 
 ;*************************** Drill actions IDs
 DRILL_POLL        equ 1
