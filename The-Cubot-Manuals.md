@@ -1,6 +1,6 @@
 # The Cubot's Structure
 
-![](https://user-images.githubusercontent.com/1919110/34620265-a3306d2e-f223-11e7-8056-326a8b94dacc.png)
+![](https://user-images.githubusercontent.com/1919110/34627628-1670c556-f240-11e7-95d4-cebd8179ea99.png)
 
 # [CPU](https://github.com/simon987/Much-Assembly-Required/wiki/CPU)
 
@@ -23,4 +23,4 @@
 - [Universal Com Port](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Universal-Com-Port)
 - [Radio Receiver](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Radio-Receiver)
 
-# TODO:Memory
+# [Random-Access Memory](https://github.com/simon987/Much-Assembly-Required/wiki/Random-Access-Memory)
