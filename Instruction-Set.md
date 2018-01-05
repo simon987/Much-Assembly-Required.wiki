@@ -119,7 +119,7 @@ destination = source
 
 ### Pseudo code
 ```py
-result = destination + source
+destination = destination + source
 ```
 
 ### SUB
