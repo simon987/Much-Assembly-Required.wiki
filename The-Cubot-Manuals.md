@@ -1,6 +1,6 @@
 # The Cubot's Structure
 
-[Add an image showing the Cubot's parts (CPU, registers and hardware)]
+![](https://user-images.githubusercontent.com/1919110/34620265-a3306d2e-f223-11e7-8056-326a8b94dacc.png)
 
 # [CPU](https://github.com/simon987/Much-Assembly-Required/wiki/CPU)
 
@@ -8,6 +8,7 @@
 - [Assembler directives](https://github.com/simon987/Much-Assembly-Required/wiki/Assembler-directives)
 
 # [Hardware](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware)
+
 - [Hologram Projector](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Hologram-Projector)
 - [Drill](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Drill)
 - [Inventory](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Inventory)
@@ -21,3 +22,5 @@
 - [Floppy Drive](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Floppy-Drive)
 - [Universal Com Port](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Universal-Com-Port)
 - [Radio Receiver](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Radio-Receiver)
+
+# TODO:Memory
