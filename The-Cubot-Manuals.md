@@ -1,13 +1,13 @@
-# The Cubot's Structure
+## The Cubot's Structure
 
 ![](https://user-images.githubusercontent.com/1919110/34627628-1670c556-f240-11e7-95d4-cebd8179ea99.png)
 
-# [CPU](https://github.com/simon987/Much-Assembly-Required/wiki/CPU)
+### [CPU](https://github.com/simon987/Much-Assembly-Required/wiki/CPU)
 
 - [Instruction Set](https://github.com/simon987/Much-Assembly-Required/wiki/Instruction-set)
 - [Assembler directives](https://github.com/simon987/Much-Assembly-Required/wiki/Assembler-directives)
 
-# [Hardware](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware)
+### [Hardware](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware)
 
 - [Hologram Projector](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Hologram-Projector)
 - [Drill](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Drill)
@@ -23,4 +23,4 @@
 - [Universal Com Port](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Universal-Com-Port)
 - [Radio Receiver](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Radio-Receiver)
 
-# [Random-Access Memory](https://github.com/simon987/Much-Assembly-Required/wiki/Random-Access-Memory)
+### [Random-Access Memory](https://github.com/simon987/Much-Assembly-Required/wiki/Random-Access-Memory)
