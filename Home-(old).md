@@ -12,6 +12,7 @@ Make sure to join the [Slack chat](https://join.slack.com/t/muchassemblyrequired
 ### Assembly language
 - [Instruction Set](https://github.com/simon987/Much-Assembly-Required/wiki/Instruction-set)
 - [CPU](https://github.com/simon987/Much-Assembly-Required/wiki/CPU)
+- [Random Access Memory](https://github.com/simon987/Much-Assembly-Required/wiki/Random-Access-Memory)
 - [Assembler directives](https://github.com/simon987/Much-Assembly-Required/wiki/Assembler-directives)
 
 ### [Hardware](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware)
