@@ -1,6 +1,6 @@
 ## The Cubot's Structure
 
-![cubot](https://user-images.githubusercontent.com/1919110/34631732-8cfcf3ba-f250-11e7-9dd1-f42363caa60e.png)
+![cubot](https://user-images.githubusercontent.com/1919110/34638875-93c8e24a-f2b3-11e7-80d1-d9360d308308.png)
 
 ### [CPU](https://github.com/simon987/Much-Assembly-Required/wiki/CPU)
 
