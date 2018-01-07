@@ -75,7 +75,7 @@ HOLO_DISPLAY_COLOR  EQU 4
     MOV A, HOLO_DISPLAY_DEC              ; MOV the constant HOLO_DISPLAY_DEC into register A
     MOV B, [DISPLAYED_DECIMAL]           ; MOV the value that DISPLAYED_DECIMAL is pointing at into register B
     HWI HWID_HOLO                        ; ...
-    ADD [DISPLAYED_DECIMAL], 1           ; adds 1 to the value pointed by DISPLAYED_DECIMAL
+    INC [DISPLAYED_DECIMAL]              ; adds 1 to the value pointed by DISPLAYED_DECIMAL
     BRK                                  ; halt execution until next tick
 ```
 ```assembly
@@ -110,6 +110,6 @@ HOLO_DISPLAY_COLOR  EQU 4
     MOV A, HOLO_DISPLAY_DEC              ; MOV the constant HOLO_DISPLAY_DEC into register A
     MOV B, [DISPLAYED_DECIMAL]           ; MOV the value that DISPLAYED_DECIMAL is pointing at into register B
     HWI HWID_HOLO                        ; ...
-    ADD [DISPLAYED_DECIMAL], 1           ; adds 1 to the value pointed by DISPLAYED_DECIMAL
+    INC [DISPLAYED_DECIMAL]              ; adds 1 to the value pointed by DISPLAYED_DECIMAL
     BRK                                  ; halt execution until next tick
 ```
