@@ -21,3 +21,15 @@ Selectors are 5-bit values that determine the addressing mode and registers invo
 | MEMORY_REG16 | | |
 | MEMORY_REG_DISP16 | | |
 | IMMEDIATE16 | `11111` | |
+
+### Register Indexes
+| Register | Number | Bit-pattern |
+| --- | --- | --- |
+| A | | |
+| B | | |
+| C | | |
+| D | | |
+| X | | |
+| Y | | |
+| SP | | |
+| BP | | |
