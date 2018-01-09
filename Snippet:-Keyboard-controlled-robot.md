@@ -182,7 +182,7 @@ west:
     HWI HWID_LEGS
     JMP end
 drill:
-    MOV A, DRILL_GATHER_SLOW
+    MOV A, DRILL_GATHER
     HWI HWID_DRILL
     JMP end
 inventory:
