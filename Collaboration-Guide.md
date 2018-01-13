@@ -12,7 +12,7 @@
 
 * **Testing**: Play the game and explore its features. If something doesn't seem to be working properly, verify if the bug hasn't already been reported and report it if it's still unknown.
 
-* **Proposing awesome solutions**: We face complicated problems and we need good solutions for them. Your idea might just do the job!
+* **Proposing awesome solutions**: We face complicated problems and we need good solutions for them. Your idea might just do the job! Write your ideas in the [Road Map](https://github.com/simon987/Much-Assembly-Required/wiki/Road-Map)!
 
 * **Coding**: If you can fix bugs and/or implement approved features, your skills are welcome. Feel free to submit Pull Requests.
 
