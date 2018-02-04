@@ -181,6 +181,9 @@ destination = destination & source
 destination = destination | source
 ```
 
+### SAL
+alias to [SHL](#SHL)
+
 ### SHL
 #### Details
 | mnemonic | opcode | operands | carry | zero | sign | overflow | break |
