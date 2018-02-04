@@ -893,6 +893,13 @@ destination = destination + 1
 destination = destination - 1
 ```
 
+### POPF
+
+### PUSHF
+
+### JA
+
+### JNA
 
 ### NOP
 #### Details
