@@ -13,12 +13,14 @@
 | [**HWI**](#hwi) *source* | *mem/reg/imm* | 0x09 |`- - - - -` |
 | [**HWQ**](#hwq) *source* | *mem/reg/imm* | 0x1C |`- - - - -` |
 | [**INC**](#inc) *destination* | *mem/reg* | 0x2A | `- X X X -` |
+| [**JA**](#ja) *target* | *mem/reg/imm* | 0x2E |`- - - - -` |
 | [**JC**](#jc) *target* | *mem/reg/imm* | 0x21 |`- - - - -` |
 | [**JG**](#jg) *target* | *mem/reg/imm* | 0x0F |`- - - - -` |
 | [**JGE**](#jge) *target* | *mem/reg/imm* | 0x10 |`- - - - -` |
 | [**JL**](#jl) *target* | *mem/reg/imm* |  0x11 |`- - - - -` |
 | [**JLE**](#jle) *target* | *mem/reg/imm* |  0x12 |`- - - - -` |
 | [**JMP**](#jmp) *target* | *mem/reg/imm* |  0x0A |`- - - - -` |
+| [**JNA**](#jna) *target* | *mem/reg/imm* | 0x2F |`- - - - -` |
 | [**JNC**](#jnc) *target* | *mem/reg/imm* | 0x22 |`- - - - -` |
 | [**JNO**](#jno) *target* | *mem/reg/imm* | 0x25 |`- - - - -` |
 | [**JNS**](#jns) *target* | *mem/reg/imm* | 0x1B |`- - - - -` |
@@ -33,12 +35,16 @@
 | [**NOT**](#not) *destination* | *mem/reg* |  0x1D |`- - - - -` |
 | [**OR**](#or) *destination*, *source* | *mem/reg*, *mem/reg/imm* | 0x05 |`0 X X 0 -` |
 | [**POP**](#pop) *destination* | *mem/reg* | 0x14 |`- - - - -` |
+| [**POPF**](#popf) | *None* | 0x2C |`X X X X -` |
 | [**PUSH**](#push) *source* | *mem/reg/imm* | 0x13 |`- - - - -` |
+| [**PUSHF**](#pushf) | *None* | 0x2D |`- - - - -` |
 | [**RCL**](#rcl) *destination*, *count* | *mem/reg*, *mem/reg/imm* | 0x27 |`X - - X -` |
 | [**RCR**](#rcr) *destination*, *count* | *mem/reg*, *mem/reg/imm* | 0x28 |`X - - X -` |
 | [**RET**](#ret) *optional-pop-value* | *imm/None* |  0x16 |`- - - - -` |
 | [**ROL**](#rol) *destination*, *count* | *mem/reg*, *mem/reg/imm* | 0x23 |`X - - X -` |
 | [**ROR**](#ror) *destination*, *count* | *mem/reg*, *mem/reg/imm* | 0x20 |`X - - X -` |
+| [**SAL**](#sal) *destination*, *count* | *mem/reg*, *mem/reg/imm* | 0x06 |`X - - X -` |
+| [**SAR**](#sar) *destination*, *count* | *mem/reg*, *mem/reg/imm* | 0x29 |`X - - X -` |
 | [**SHL**](#shl) *destination*, *count* | *mem/reg*, *mem/reg/imm* | 0x06 |`X - - X -` |
 | [**SHR**](#shr) *destination*, *count* | *mem/reg*, *mem/reg/imm* | 0x07 |`X - - X -` |
 | [**SUB**](#sub) *destination*, *source* | *mem/reg*, *mem/reg/imm* |  0x03 |`X X X X -` |
