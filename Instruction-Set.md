@@ -182,7 +182,7 @@ destination = destination | source
 ```
 
 ### SAL
-alias to [SHL](#SHL)
+alias to [SHL](#shl)
 
 ### SHL
 #### Details
