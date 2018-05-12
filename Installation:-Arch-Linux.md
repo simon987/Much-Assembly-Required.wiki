@@ -1,3 +1,5 @@
+**Instructions outdated: See README.md**
+
 Go to some nice empty directory.
 
 ```
