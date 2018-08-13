@@ -1,3 +1,5 @@
+**NOTE: The drill currently has no effect**
+
 Apachicorp's _APH13 Mining drill_ is an all-in-one solution for all your excavation needs! Its electric motor can operate at two different speeds.
 
 ### Specifications
