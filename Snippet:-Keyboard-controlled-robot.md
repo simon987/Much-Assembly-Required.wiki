@@ -192,7 +192,7 @@ inventory:
     HWI HWID_HOLO
     JMP end
 inventory_clear:
-    MOV A, INV_EMPTY
+    MOV A, INV_CLEAR
     HWI HWID_INV
     JMP end
 laser_biomass:
