@@ -14,6 +14,12 @@ Execute this command in your browser's console
 DEBUG = true
 ```
 
+### Debug values
+Here is a list of available variables
+```javascript
+Debug.SELF_ID // Object id of your cubot
+```
+
 ## Debug API
 These commands can be ran from your browser's console
 
