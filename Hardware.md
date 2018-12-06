@@ -35,3 +35,6 @@ HWI INVENTORY_HW
 | [Floppy Drive](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Floppy-Drive) | `0x000B` |
 | [Radio Receiver](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Radio-Receiver) | `0x000C` |
 | [Universal Com Port](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Universal-Com-Port) | `0x000D` |
+| [Core]() | `0x000E` |
+| [Shield]() | `0x000F` |
+| [Construction Arm]() | `0x0010` |
