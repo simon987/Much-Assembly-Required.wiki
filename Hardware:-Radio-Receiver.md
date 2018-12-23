@@ -2,7 +2,7 @@ The radio receiver hardware allows an unit to read messages from [Radio Towers](
 
 ### Specifications
 Manufacturer: Apachicorp  
-Version: ????
+Version: ????       
 Default address: `0x000C`  
 Hardware ID: `0x000C`
 
