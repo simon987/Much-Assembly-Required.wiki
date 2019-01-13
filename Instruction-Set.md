@@ -1,5 +1,5 @@
 # Instruction set
-The [instruction table](#instruction-table-with-affected-flags) and [instructions][#instructions] are sorted alphabetically.
+The [instruction table](#instruction-table-with-affected-flags) and [instructions](#instructions) are sorted alphabetically.
 
 ### Instruction table with affected flags
 | Instruction mnemonic | Operands | Opcode | `C Z S O B` |
