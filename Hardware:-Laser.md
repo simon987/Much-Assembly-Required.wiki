@@ -5,6 +5,7 @@ Manufacturer: Bexsh Optics
 Version: 2.0B  
 Default address: `0x0002`  
 Hardware ID: `0x0002`  
+Damage: `25` hit points
 
 ### Interrupt Behavior
 | Value of A | Action | Energy cost | Result |
