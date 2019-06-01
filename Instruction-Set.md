@@ -70,33 +70,33 @@ Current opcodes unsused
 | [**ROR**](#ror) *destination*, *count* | *mem/reg*, *mem/reg/imm* | 0x20 |`X - - X -` |
 | [**SAL**](#sal) *destination*, *count* | *mem/reg*, *mem/reg/imm* | 0x06 |`X - - X -` |
 | [**SAR**](#sar) *destination*, *count* | *mem/reg*, *mem/reg/imm* | 0x29 |`X - - X -` |
-| [**SETcc**](#setcc) *destination* | *mem/reg* | 0x50 |`- - - - -` |
-| [**SETA**](#seta) *destination* | *mem/reg* | 0x50 |`- - - - -` |
-| [**SETAE**](#setae) *destination* | *mem/reg* | 0x50 |`- - - - -` |
-| [**SETB**](#setb) *destination* | *mem/reg* | 0x50 |`- - - - -` |
-| [**SETBE**](#setbe) *destination* | *mem/reg* | 0x50 |`- - - - -` |
-| [**SETC**](#setc) *destination* | *mem/reg* | 0x50 |`- - - - -` |
-| [**SETE**](#sete) *destination* | *mem/reg* | 0x50 |`- - - - -` |
-| [**SETG**](#setg) *destination* | *mem/reg* | 0x50 |`- - - - -` |
-| [**SETGE**](#setge) *destination* | *mem/reg* | 0x50 |`- - - - -` |
-| [**SETL**](#setl) *destination* | *mem/reg* | 0x50 |`- - - - -` |
-| [**SETLE**](#setle) *destination* | *mem/reg* | 0x50 |`- - - - -` |
-| [**SETS**](#sets) *destination* | *mem/reg* | 0x50 |`- - - - -` |
-| [**SETO**](#seto) *destination* | *mem/reg* | 0x50 |`- - - - -` |
-| [**SETZ**](#setz) *destination* | *mem/reg* | 0x50 |`- - - - -` |
-| [**SETNA**](#setna) *destination* | *mem/reg* | 0x50 |`- - - - -` |
-| [**SETNAE**](#setnae) *destination* | *mem/reg* | 0x50 |`- - - - -` |
-| [**SETNB**](#setnb) *destination* | *mem/reg* | 0x50 |`- - - - -` |
-| [**SETNBE**](#setnbe) *destination* | *mem/reg* | 0x50 |`- - - - -` |
-| [**SETNC**](#setnc) *destination* | *mem/reg* | 0x50 |`- - - - -` |
-| [**SETNE**](#setne) *destination* | *mem/reg* | 0x50 |`- - - - -` |
-| [**SETNG**](#setng) *destination* | *mem/reg* | 0x50 |`- - - - -` |
-| [**SETNGE**](#setnge) *destination* | *mem/reg* | 0x50 |`- - - - -` |
-| [**SETNL**](#setnl) *destination* | *mem/reg* | 0x50 |`- - - - -` |
-| [**SETNLE**](#setnle) *destination* | *mem/reg* | 0x50 |`- - - - -` |
-| [**SETNO**](#setnlo) *destination* | *mem/reg* | 0x50 |`- - - - -` |
-| [**SETNS**](#setnls) *destination* | *mem/reg* | 0x50 |`- - - - -` |
-| [**SETNZ**](#setnz) *destination* | *mem/reg* | 0x50 |`- - - - -` |
+| [**SETcc**](#setcc) *destination* | *mem/reg* | 0x32 |`- - - - -` |
+| [**SETA**](#seta) *destination* | *mem/reg* | 0x32 |`- - - - -` |
+| [**SETAE**](#setae) *destination* | *mem/reg* | 0x32 |`- - - - -` |
+| [**SETB**](#setb) *destination* | *mem/reg* | 0x32 |`- - - - -` |
+| [**SETBE**](#setbe) *destination* | *mem/reg* | 0x32 |`- - - - -` |
+| [**SETC**](#setc) *destination* | *mem/reg* | 0x32 |`- - - - -` |
+| [**SETE**](#sete) *destination* | *mem/reg* | 0x32 |`- - - - -` |
+| [**SETG**](#setg) *destination* | *mem/reg* | 0x32 |`- - - - -` |
+| [**SETGE**](#setge) *destination* | *mem/reg* | 0x32 |`- - - - -` |
+| [**SETL**](#setl) *destination* | *mem/reg* | 0x32 |`- - - - -` |
+| [**SETLE**](#setle) *destination* | *mem/reg* | 0x32 |`- - - - -` |
+| [**SETS**](#sets) *destination* | *mem/reg* | 0x32 |`- - - - -` |
+| [**SETO**](#seto) *destination* | *mem/reg* | 0x32 |`- - - - -` |
+| [**SETZ**](#setz) *destination* | *mem/reg* | 0x32 |`- - - - -` |
+| [**SETNA**](#setna) *destination* | *mem/reg* | 0x32 |`- - - - -` |
+| [**SETNAE**](#setnae) *destination* | *mem/reg* | 0x32 |`- - - - -` |
+| [**SETNB**](#setnb) *destination* | *mem/reg* | 0x32 |`- - - - -` |
+| [**SETNBE**](#setnbe) *destination* | *mem/reg* | 0x32 |`- - - - -` |
+| [**SETNC**](#setnc) *destination* | *mem/reg* | 0x32 |`- - - - -` |
+| [**SETNE**](#setne) *destination* | *mem/reg* | 0x32 |`- - - - -` |
+| [**SETNG**](#setng) *destination* | *mem/reg* | 0x32 |`- - - - -` |
+| [**SETNGE**](#setnge) *destination* | *mem/reg* | 0x32 |`- - - - -` |
+| [**SETNL**](#setnl) *destination* | *mem/reg* | 0x32 |`- - - - -` |
+| [**SETNLE**](#setnle) *destination* | *mem/reg* | 0x32 |`- - - - -` |
+| [**SETNO**](#setnlo) *destination* | *mem/reg* | 0x32 |`- - - - -` |
+| [**SETNS**](#setnls) *destination* | *mem/reg* | 0x32 |`- - - - -` |
+| [**SETNZ**](#setnz) *destination* | *mem/reg* | 0x32 |`- - - - -` |
 | [**SHL**](#shl) *destination*, *count* | *mem/reg*, *mem/reg/imm* | 0x06 |`X - - X -` |
 | [**SHR**](#shr) *destination*, *count* | *mem/reg*, *mem/reg/imm* | 0x07 |`X - - X -` |
 | [**SUB**](#sub) *destination*, *source* | *mem/reg*, *mem/reg/imm* |  0x03 |`X X X X -` |
