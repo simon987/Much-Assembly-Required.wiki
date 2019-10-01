@@ -149,7 +149,7 @@ Some instructions will change certain flags based on their result. These are in 
 #### Description
 `ADD` replaces the destination operand with the sum of the source and destination operands. It sets the carry flag if there is an overflow.
 
-### Pseudo code
+#### Pseudo code
 ```py
 destination = destination + source
 ```
