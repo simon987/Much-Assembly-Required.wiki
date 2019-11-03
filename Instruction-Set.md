@@ -922,7 +922,7 @@ else:
 ```
 
 ### SAL
-alias to [SHL](#shl)
+`SAL` is an alias for the [`SHL`](#shl) instruction
 
 ### SAR
 #### Details
