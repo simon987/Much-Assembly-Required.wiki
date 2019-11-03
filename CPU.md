@@ -5,7 +5,7 @@ After each tick, all [FLAGS](https://github.com/simon987/Much-Assembly-Required/
 
 *_about 960,000 instructions in game server (2.4 GHz, single core)_   
    
-_See also_: [Battery Hardware](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Battery)
+_See also_: [Battery Hardware](https://github.com/simon987/Much-Assembly-Required/wiki/(Hardware)-Battery)
 
 ## CPU Architecture
 

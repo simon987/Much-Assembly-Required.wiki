@@ -16,19 +16,19 @@ Make sure to join the [Slack chat](https://join.slack.com/t/muchassemblyrequired
 - [Assembler directives](https://github.com/simon987/Much-Assembly-Required/wiki/Assembler-directives)
 
 ### [Hardware](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware)
-- [Hologram Projector](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Hologram-Projector)
-- [Drill](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Drill)
-- [Inventory](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Inventory)
-- [Laser](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Laser)  
-- [Legs](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Legs)
-- [LiDAR](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-LiDAR)  
-- [Keyboard](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Keyboard)  
-- [Battery](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Battery)
-- [Random number generator](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Random-Number-Generator)
-- [Clock](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Clock)
-- [Floppy Drive](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Floppy-Drive)
-- [Universal Com Port](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Universal-Com-Port)
-- [Radio Receiver](https://github.com/simon987/Much-Assembly-Required/wiki/Hardware:-Radio-Receiver)
+- [Hologram Projector](https://github.com/simon987/Much-Assembly-Required/wiki/(Hardware)-Hologram-Projector)
+- [Drill](https://github.com/simon987/Much-Assembly-Required/wiki/(Hardware)-Drill)
+- [Inventory](https://github.com/simon987/Much-Assembly-Required/wiki/(Hardware)-Inventory)
+- [Laser](https://github.com/simon987/Much-Assembly-Required/wiki/(Hardware)-Laser)  
+- [Legs](https://github.com/simon987/Much-Assembly-Required/wiki/(Hardware)-Legs)
+- [LiDAR](https://github.com/simon987/Much-Assembly-Required/wiki/(Hardware)-LiDAR)  
+- [Keyboard](https://github.com/simon987/Much-Assembly-Required/wiki/(Hardware)-Keyboard)  
+- [Battery](https://github.com/simon987/Much-Assembly-Required/wiki/(Hardware)-Battery)
+- [Random number generator](https://github.com/simon987/Much-Assembly-Required/wiki/(Hardware)-Random-Number-Generator)
+- [Clock](https://github.com/simon987/Much-Assembly-Required/wiki/(Hardware)-Clock)
+- [Floppy Drive](https://github.com/simon987/Much-Assembly-Required/wiki/(Hardware)-Floppy-Drive)
+- [Universal Com Port](https://github.com/simon987/Much-Assembly-Required/wiki/(Hardware)-Universal-Com-Port)
+- [Radio Receiver](https://github.com/simon987/Much-Assembly-Required/wiki/(Hardware)-Radio-Receiver)
 
 ### Game universe
 - [Game universe](https://github.com/simon987/Much-Assembly-Required/wiki/Game-Universe)
@@ -44,4 +44,4 @@ Make sure to join the [Slack chat](https://join.slack.com/t/muchassemblyrequired
 
 Installation instructions are work-in-progress, and might become outdated. Nevertheless, here is what is written up.
 
-- [Installation instructions for Arch Linux](https://github.com/simon987/Much-Assembly-Required/wiki/Installation:-Arch-Linux)
+- [Installation instructions for Arch Linux](https://github.com/simon987/Much-Assembly-Required/wiki/(Installation)-Arch-Linux)
