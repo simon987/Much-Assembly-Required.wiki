@@ -1,6 +1,6 @@
 Welcome to the Much Assembly Required wiki!
 
-Make sure to join the [Slack chat](https://join.slack.com/t/muchassemblyrequired/shared_invite/enQtMjY3Mjc1OTUwNjEwLTkyOTIwOTA5OGY4MDVlMGI4NzM5YzlhMWJiMGY1OWE2NjUxODQ1NWQ1YTcxMTA1NGZkYzNjYzMyM2E1ODdmNzg)!
+Make sure to join the [Slack chat](https://join.slack.com/t/muchassemblyrequired/shared_invite/enQtMjY3Mjc1OTUwNjEwLWRjMjRkZTg2N2EyNWRjN2YyMDc0YzIyMTUyYzFiNTBmMTU3OGQ1ZjA0MWY0M2IyYjUxZTA4NjRkMWVkNDk2NzY)!
 
 **(temporary?)** [Old Home page](https://github.com/simon987/Much-Assembly-Required/wiki/Home-(old))
 
