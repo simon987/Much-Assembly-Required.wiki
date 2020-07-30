@@ -8,7 +8,6 @@ The following directives are explained:
 - [DUP](#dup)
 - [Sections](#sections)
 - [Strings](#strings)
-- [Characters](#characters)
 - [ORG](#org)
 
 ## EQU
