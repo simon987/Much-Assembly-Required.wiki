@@ -1,4 +1,4 @@
-The Universal Communication Port, or Com Port for short enables communication between machines and structures. This device is coupled to an internal message buffer, which can contain up to 40 words. The internal buffer is emptied into the console screen at the end of every tick. 
+The Universal Communication Port, or Com Port for short enables communication between machines and structures. This device is coupled to an internal message buffer, which can contain up to 40 messages. Each message is sequence of 8 words. The internal buffer is emptied into the console screen at the end of every tick. 
 
 ### Specifications
 Manufacturer: Apachicorp  
